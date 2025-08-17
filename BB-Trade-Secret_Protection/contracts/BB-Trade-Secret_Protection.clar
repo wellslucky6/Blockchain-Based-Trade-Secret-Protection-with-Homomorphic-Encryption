@@ -294,7 +294,6 @@
     (ok (get encrypted-data secret))
   )
 )
-
 ;; Get operation result
 (define-read-only (get-operation-result (operation-id uint))
   (map-get? homomorphic-operations { operation-id: operation-id })
