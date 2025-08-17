@@ -168,7 +168,6 @@
     )
   )
 )
-
 ;; Verify homomorphic computation result
 (define-public (verify-operation-result
   (operation-id uint)
