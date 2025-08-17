@@ -118,7 +118,6 @@
     (ok true)
   )
 )
-
 ;; Perform homomorphic computation on encrypted trade secret
 (define-public (perform-homomorphic-operation
   (secret-id uint)
