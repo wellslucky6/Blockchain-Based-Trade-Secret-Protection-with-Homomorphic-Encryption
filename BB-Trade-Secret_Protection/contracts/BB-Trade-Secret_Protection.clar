@@ -187,7 +187,6 @@
     (ok true)
   )
 )
-
 ;; Revoke access permission
 (define-public (revoke-access
   (secret-id uint)
