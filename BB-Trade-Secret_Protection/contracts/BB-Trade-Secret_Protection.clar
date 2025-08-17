@@ -254,7 +254,6 @@
     ERR_NOT_FOUND
   )
 )
-
 ;; Get trade secret info (without encrypted data)
 (define-read-only (get-trade-secret-info (secret-id uint))
   (match (map-get? trade-secrets { secret-id: secret-id })
