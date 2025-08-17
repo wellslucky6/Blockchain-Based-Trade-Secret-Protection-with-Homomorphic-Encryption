@@ -199,7 +199,6 @@
     (ok true)
   )
 )
-
 ;; Update trade secret metadata
 (define-public (update-secret-metadata
   (secret-id uint)
