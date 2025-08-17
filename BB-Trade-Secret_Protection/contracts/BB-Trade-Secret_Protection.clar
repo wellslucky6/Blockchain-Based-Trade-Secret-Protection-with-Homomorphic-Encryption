@@ -93,7 +93,6 @@
     (ok secret-id)
   )
 )
-
 ;; Grant access permission to another user
 (define-public (grant-access
   (secret-id uint)
