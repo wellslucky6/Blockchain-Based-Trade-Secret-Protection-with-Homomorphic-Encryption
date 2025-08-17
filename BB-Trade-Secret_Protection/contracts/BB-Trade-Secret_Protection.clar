@@ -298,7 +298,6 @@
 (define-read-only (get-operation-result (operation-id uint))
   (map-get? homomorphic-operations { operation-id: operation-id })
 )
-
 ;; Check access permission
 (define-read-only (check-access (secret-id uint) (accessor principal))
   (map-get? access-permissions { secret-id: secret-id, accessor: accessor })
